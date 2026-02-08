@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 400px; padding: 16px; font-family: 'Segoe UI', sans-serif; margin: 0; }
+    h1 { font-size: 18px; margin: 0 0 16px 0; }
+    .status { padding: 12px; border-radius: 4px; margin-bottom: 16px; }
+    .status.running { background: #e6f4ea; color: #137333; }
+    .status.stopped { background: #fce8e6; color: #c5221f; }
+    .command-box { background: #f1f3f4; padding: 12px; border-radius: 4px; font-family: monospace; font-size: 12px; margin-bottom: 16px; }
+    button { background: #1a73e8; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>⚙️ Nomada GAS Sync</h1>
+  <div id="serverStatus" class="status stopped">⚠️ Server not running</div>
+  <div class="command-box">node ~/Documents/nomada-gas-github-extension/server.js</div>
+  <button id="copyCommand">Copy Command</button>
+  <script src="popup.js"></script>
+</body>
+</html>
